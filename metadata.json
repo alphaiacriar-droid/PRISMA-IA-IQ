@@ -1,0 +1,5 @@
+{
+  "name": "Prisma Bot Dashboard",
+  "description": "A professional trading bot dashboard simulating the Prisma Ultimate strategy with real-time charting, signal scanning, and performance analytics.",
+  "requestFramePermissions": []
+}
